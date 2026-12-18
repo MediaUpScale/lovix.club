@@ -9,8 +9,8 @@
     if (!/\.[a-z0-9]+$/i.test(lower) && lower.charAt(lower.length - 1) !== "/") lower += "/";
     var target = lower + location.search + location.hash;
     var here = path + location.search + location.hash;
-    var lada = lower === "/lada/" || lower.indexOf("/lada/") === 0;
-    if (lada && target !== here) {
+    var isProfile = lower === "/lada/" || lower.indexOf("/lada/") === 0 || lower === "/moo/" || lower.indexOf("/moo/") === 0;
+    if (isProfile && target !== here) {
       location.replace(target);
       return;
     }
