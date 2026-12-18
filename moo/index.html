@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+(function () {
+  var path = location.pathname;
+  var lower = path.toLowerCase();
+  if (!/\.[a-z0-9]+$/i.test(lower) && lower.charAt(lower.length - 1) !== "/") lower += "/";
+  if (lower !== path && (lower === "/moo/" || lower.indexOf("/moo/") === 0)) {
+    location.replace(lower + location.search + location.hash);
+    return;
+  }
+  try { if (localStorage.getItem("lovix-age") === "1") document.documentElement.classList.add("age-ok"); } catch (e) {}
+})();
+</script>
+<script>
+function lovixTurnstileOk() {
+  var btn = document.getElementById("age-enter");
+  if (!btn) return;
+  btn.disabled = false;
+  btn.textContent = "Enter";
+}
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <title>Moo · Lovix</title>
+  <meta name="description" content="Moo is a verified creator on Lovix. Previews, the library, and the exclusive path.">
+  <meta name="rating" content="adult">
+  <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
+  <meta name="theme-color" content="#09060f">
+  <link rel="canonical" href="https://lovix.club/moo/">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/lovix.css">
+  <link rel="preload" as="image" href="/moo/media/01.jpg">
+  <script>window.LOVIX_PAGE = "moo";</script>
+  <script src="/js/models.js"></script>
+</head>
+<body>
+  <div class="gate" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="gate-card gate-disclaimer">
+      <h2 id="age-title" class="display">Mature Content Disclaimer!</h2>
+      <p>This site contains adult material. Enter only if you are at least 18 and viewing it is legal where you live.</p>
+      <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="dark" data-callback="lovixTurnstileOk"></div>
+      <button type="button" class="btn btn-solid" id="age-enter" disabled>VERIFYING...</button>
+      <nav class="gate-legal" aria-label="Legal">
+        <a href="/2257/">2257</a>
+        <a href="/dmca/">DMCA</a>
+        <a href="/terms/">Terms</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </div>
+  <div id="site">
+    <a class="skip" href="#content">Skip to content</a>
+    <main id="content">
+      <div id="profile-mount"></div>
+      <section class="seal" aria-label="Why Lovix">
+        <div class="seal-card">
+          <div>
+            <h2>The best place to watch amazing creators <em>live</em></h2>
+            <ul class="seal-ticks">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="m10 8.8 5 3.2-5 3.2Z" fill="currentColor"/></svg>Instant Access</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 5 6.5v5.2c0 4.2 2.8 7.2 7 8.8 4.2-1.6 7-4.6 7-8.8V6.5L12 3.5Z" stroke="currentColor" stroke-width="1.6"/></svg>100% Secure</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 3 6 13h5l-1 8 8-12h-5l0-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>HD Quality</li>
+            </ul>
+          </div>
+          <button class="try" type="button">Try it Now</button>
+        </div>
+        <ul class="badges">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 5 6.5v5.2c0 4.2 2.8 7.2 7 8.8 4.2-1.6 7-4.6 7-8.8V6.5L12 3.5Z" stroke="currentColor" stroke-width="1.6"/></svg>
+            <h3>Verified Creator</h3>
+            <p>Authentic &amp; verified</p>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.2-5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M20 4.5V9h-4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Updated Daily</h3>
+            <p>New content every day</p>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V8a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <h3>Private Livestream</h3>
+            <p>100% secure</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="foot">
+      <nav aria-label="Legal">
+        <a href="/2257/">2257 Statement</a>
+        <a href="/dmca/">DMCA</a>
+        <a href="/terms/">Terms</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+      <p>© 2026 Lovix. Adults only.</p>
+    </footer>
+  </div>
+  <div id="offer" class="offer" hidden>
+    <button class="offer-backdrop" type="button" data-offer-close aria-label="Close"></button>
+    <div class="offer-card" role="dialog" aria-modal="true" aria-labelledby="offer-title">
+      <button class="offer-x" type="button" data-offer-close aria-label="Close">×</button>
+      <a class="offer-go" href="#" rel="nofollow sponsored noopener noreferrer">
+        <h2 id="offer-title">Join for FREE</h2>
+        <ol class="offer-steps">
+          <li><span>1</span>Create a free account</li>
+          <li><span>2</span>Get free lifetime membership</li>
+          <li><span>3</span>Enjoy thousands of models like me</li>
+        </ol>
+        <img id="offer-photo" alt="" width="583" height="789">
+        <span class="offer-cta">Join for free <span class="count" id="offer-count">5</span></span>
+      </a>
+    </div>
+  </div>
+  <script src="/js/profile.js"></script>
+  <script src="/js/age.js"></script>
+</body>
+</html>

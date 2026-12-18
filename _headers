@@ -2,5 +2,7 @@
   Cache-Control: public, max-age=0, must-revalidate
 /lada/
   Cache-Control: public, max-age=0, must-revalidate
+/moo/
+  Cache-Control: public, max-age=0, must-revalidate
 /404.html
   Cache-Control: no-store
