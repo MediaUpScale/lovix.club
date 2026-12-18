@@ -8,7 +8,7 @@
   var path = location.pathname;
   var lower = path.toLowerCase();
   if (!/\.[a-z0-9]+$/i.test(lower) && lower.charAt(lower.length - 1) !== "/") lower += "/";
-  if (lower !== path && (lower === "/lada/" || lower.indexOf("/lada/") === 0 || lower === "/moo/" || lower.indexOf("/moo/") === 0)) {
+  if (lower !== path && (lower === "/lada/" || lower.indexOf("/lada/") === 0)) {
     location.replace(lower + location.search + location.hash);
     return;
   }
