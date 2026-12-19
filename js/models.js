@@ -38,17 +38,17 @@ var LOVIX_MODELS = [
     card: "/moo/media/01.jpg",
     affiliate: "https://t.ajrkmx7.com/397226/8780/32513?aff_sub=MOON&po=6533&aff_sub5=SF_006OG000004lmDN",
     slides: [
-      { src: "/moo/media/01.jpg", w: 517, h: 655 },
+      { src: "/moo/media/01.jpg", w: 527, h: 851 },
       { src: "/moo/media/02.jpg", w: 766, h: 865 },
-      { src: "/moo/media/03.jpg", w: 527, h: 851 },
+      { src: "/moo/media/03.jpg", w: 517, h: 655 },
       { src: "/moo/media/04.jpg", w: 404, h: 553 },
       { src: "/moo/media/05.jpg", w: 598, h: 763 },
       { src: "/moo/media/06.jpg", w: 475, h: 482, locked: true }
     ],
     strip: [
-      { src: "/moo/media/01.jpg", w: 517, h: 655 },
+      { src: "/moo/media/01.jpg", w: 527, h: 851 },
       { src: "/moo/media/02.jpg", w: 766, h: 865 },
-      { src: "/moo/media/03.jpg", w: 527, h: 851 },
+      { src: "/moo/media/03.jpg", w: 517, h: 655 },
       { src: "/moo/media/06.jpg", w: 475, h: 482, locked: true }
     ]
   }
