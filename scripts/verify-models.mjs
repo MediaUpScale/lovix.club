@@ -12,8 +12,14 @@ vm.runInContext(modelsSrc, modelsCtx);
 const { LOVIX_MODELS } = modelsCtx;
 
 const NEW_IDS = ["celyboo", "watercherrypie", "nany136", "hannahnodubs"];
-const AFF_EXPECTED = (sub) =>
-  `https://t.ajrkmx7.com/397226/8780/32513?aff_sub=${sub}&po=6533&aff_sub5=SF_006OG000004lmDN`;
+const STREAMATE_AFFILIATE = {
+  lada: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.201",
+  moo: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.202",
+  celyboo: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.203",
+  watercherrypie: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.204",
+  nany136: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.205",
+  hannahnodubs: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.206",
+};
 const STORE = "/cursor/stores/bot/lovix-models";
 
 function jpegSize(path) {
@@ -38,10 +44,15 @@ function sha256(path) {
   return createHash("sha256").update(readFileSync(path)).digest("hex");
 }
 
+for (const [id, affiliateUrl] of Object.entries(STREAMATE_AFFILIATE)) {
+  const model = LOVIX_MODELS.find((m) => m.id === id);
+  assert.ok(model, `model ${id} in models.js`);
+  assert.equal(model.affiliate, affiliateUrl, `affiliate ${id}`);
+}
+
 for (const id of NEW_IDS) {
   const model = LOVIX_MODELS.find((m) => m.id === id);
   assert.ok(model, `model ${id} in models.js`);
-  assert.equal(model.affiliate, AFF_EXPECTED(id), `affiliate ${id}`);
 
   for (const shot of model.slides) {
     const p = join(root, shot.src);
