@@ -51,6 +51,109 @@ var LOVIX_MODELS = [
       { src: "/moo/media/03.jpg", w: 517, h: 655 },
       { src: "/moo/media/06.jpg", w: 475, h: 482, locked: true }
     ]
+  },
+  {
+    id: "celyboo",
+    name: "Cely Boo",
+    videos: 91,
+    photos: 48,
+    verified: true,
+    avatar: "/celyboo/media/avatar.jpg",
+    card: "/celyboo/media/01.jpg",
+    affiliate: "https://t.ajrkmx7.com/397226/8780/32513?aff_sub=celyboo&po=6533&aff_sub5=SF_006OG000004lmDN",
+    heroLoop: {
+      mp4: "/celyboo/media/loop.mp4",
+      webp: "/celyboo/media/loop.webp",
+      poster: "/celyboo/media/01.jpg",
+      w: 480,
+      h: 704
+    },
+    slides: [
+      { src: "/celyboo/media/01.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/02.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/03.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/04.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/05.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/06.jpg", w: 723, h: 1200, locked: true }
+    ],
+    strip: [
+      { src: "/celyboo/media/01.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/02.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/03.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/06.jpg", w: 723, h: 1200, locked: true }
+    ]
+  },
+  {
+    id: "watercherrypie",
+    name: "Watercherrypie",
+    videos: 76,
+    photos: 59,
+    verified: true,
+    avatar: "/watercherrypie/media/avatar.jpg",
+    card: "/watercherrypie/media/01.jpg",
+    affiliate: "https://t.ajrkmx7.com/397226/8780/32513?aff_sub=watercherrypie&po=6533&aff_sub5=SF_006OG000004lmDN",
+    slides: [
+      { src: "/watercherrypie/media/01.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/02.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/03.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/04.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/05.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/06.jpg", w: 800, h: 1200, locked: true }
+    ],
+    strip: [
+      { src: "/watercherrypie/media/01.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/02.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/03.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/06.jpg", w: 800, h: 1200, locked: true }
+    ]
+  },
+  {
+    id: "nany136",
+    name: "Nany",
+    videos: 88,
+    photos: 45,
+    verified: true,
+    avatar: "/nany136/media/avatar.jpg",
+    card: "/nany136/media/01.jpg",
+    affiliate: "https://t.ajrkmx7.com/397226/8780/32513?aff_sub=nany136&po=6533&aff_sub5=SF_006OG000004lmDN",
+    slides: [
+      { src: "/nany136/media/01.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/02.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/03.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/04.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/05.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/06.jpg", w: 723, h: 1200, locked: true }
+    ],
+    strip: [
+      { src: "/nany136/media/01.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/02.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/03.jpg", w: 723, h: 1200 },
+      { src: "/nany136/media/06.jpg", w: 723, h: 1200, locked: true }
+    ]
+  },
+  {
+    id: "hannahnodubs",
+    name: "Hannah",
+    videos: 79,
+    photos: 54,
+    verified: true,
+    avatar: "/hannahnodubs/media/avatar.jpg",
+    card: "/hannahnodubs/media/01.jpg",
+    affiliate: "https://t.ajrkmx7.com/397226/8780/32513?aff_sub=hannahnodubs&po=6533&aff_sub5=SF_006OG000004lmDN",
+    slides: [
+      { src: "/hannahnodubs/media/01.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/02.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/03.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/04.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/05.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/06.jpg", w: 723, h: 1200, locked: true }
+    ],
+    strip: [
+      { src: "/hannahnodubs/media/01.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/02.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/03.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/06.jpg", w: 723, h: 1200, locked: true }
+    ]
   }
 ];
 

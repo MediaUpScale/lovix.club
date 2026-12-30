@@ -14,7 +14,46 @@
   var slides = model.slides.map(function (shot, n) {
     var cls = "slide" + (n === 0 ? " is-on" : "") + (shot.locked ? " is-locked" : "");
     var eager = n === 0 ? ' fetchpriority="high"' : ' loading="lazy"';
-    return '<div class="' + cls + '"><img src="' + shot.src + '" alt="' + model.name + ' preview ' + (n + 1) + '" width="' + shot.w + '" height="' + shot.h + '"' + eager + '>' + (shot.locked ? lock : "") + "</div>";
+    var media;
+    if (n === 0 && model.heroLoop) {
+      var loop = model.heroLoop;
+      media =
+        '<video autoplay muted loop playsinline poster="' +
+        loop.poster +
+        '" width="' +
+        loop.w +
+        '" height="' +
+        loop.h +
+        '"' +
+        eager +
+        '><source src="' +
+        loop.mp4 +
+        '" type="video/mp4"><img src="' +
+        loop.poster +
+        '" alt="' +
+        model.name +
+        ' preview" width="' +
+        loop.w +
+        '" height="' +
+        loop.h +
+        '"></video>';
+    } else {
+      media =
+        '<img src="' +
+        shot.src +
+        '" alt="' +
+        model.name +
+        " preview " +
+        (n + 1) +
+        '" width="' +
+        shot.w +
+        '" height="' +
+        shot.h +
+        '"' +
+        eager +
+        ">";
+    }
+    return '<div class="' + cls + '">' + media + (shot.locked ? lock : "") + "</div>";
   }).join("");
   var dots = model.slides.map(function (_, n) {
     return '<span class="dot"' + (n === 0 ? ' aria-current="true"' : "") + "><span></span></span>";
