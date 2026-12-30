@@ -29,7 +29,7 @@
         '><source src="' +
         loop.mp4 +
         '" type="video/mp4"><img src="' +
-        loop.webp +
+        loop.poster +
         '" alt="' +
         model.name +
         ' preview" width="' +
