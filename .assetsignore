@@ -1,0 +1,4 @@
+# Not served on lovix.club; keeps Worker asset upload buckets under platform limits.
+lada/Screenshot*.png
+lada/profile/
+scripts/
