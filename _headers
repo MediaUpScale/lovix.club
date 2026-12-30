@@ -4,5 +4,13 @@
   Cache-Control: public, max-age=0, must-revalidate
 /moo/
   Cache-Control: public, max-age=0, must-revalidate
+/celyboo/
+  Cache-Control: public, max-age=0, must-revalidate
+/watercherrypie/
+  Cache-Control: public, max-age=0, must-revalidate
+/nany136/
+  Cache-Control: public, max-age=0, must-revalidate
+/hannahnodubs/
+  Cache-Control: public, max-age=0, must-revalidate
 /404.html
   Cache-Control: no-store
