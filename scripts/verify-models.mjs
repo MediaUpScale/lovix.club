@@ -20,7 +20,8 @@ const STREAMATE_AFFILIATE = {
   nany136: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.205",
   hannahnodubs: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.206",
 };
-const STORE = "/cursor/stores/bot/lovix-models";
+const STORE = "/cursor/stores/bot/lovix-models-v2";
+const LOOP_IDS = ["celyboo", "watercherrypie", "nany136"];
 
 function jpegSize(path) {
   const b = readFileSync(path);
@@ -84,14 +85,17 @@ for (const id of NEW_IDS) {
     assert.equal(sha256(dest), sha256(src), `sha256 ${id}/${n}.jpg`);
   }
 
-  if (id === "celyboo") {
+  if (LOOP_IDS.includes(id)) {
     for (const name of ["loop.mp4", "loop.webp"]) {
       assert.equal(
-        sha256(join(root, "celyboo/media", name)),
-        sha256(join(STORE, "celyboo", name)),
-        `sha256 celyboo/${name}`
+        sha256(join(root, id, "media", name)),
+        sha256(join(STORE, id, name)),
+        `sha256 ${id}/${name}`
       );
     }
+    assert.ok(model.heroLoop, `heroLoop ${id}`);
+    assert.equal(model.heroLoop.w, 480, `heroLoop w ${id}`);
+    assert.equal(model.heroLoop.h, 704, `heroLoop h ${id}`);
   }
 }
 

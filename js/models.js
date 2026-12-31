@@ -68,17 +68,17 @@ var LOVIX_MODELS = [
       h: 704
     },
     slides: [
-      { src: "/celyboo/media/01.jpg", w: 723, h: 1200 },
-      { src: "/celyboo/media/02.jpg", w: 723, h: 1200 },
-      { src: "/celyboo/media/03.jpg", w: 723, h: 1200 },
-      { src: "/celyboo/media/04.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/01.jpg", w: 800, h: 1328 },
+      { src: "/celyboo/media/02.jpg", w: 800, h: 1328 },
+      { src: "/celyboo/media/03.jpg", w: 800, h: 1328 },
+      { src: "/celyboo/media/04.jpg", w: 800, h: 1328 },
       { src: "/celyboo/media/05.jpg", w: 723, h: 1200 },
       { src: "/celyboo/media/06.jpg", w: 723, h: 1200, locked: true }
     ],
     strip: [
-      { src: "/celyboo/media/01.jpg", w: 723, h: 1200 },
-      { src: "/celyboo/media/02.jpg", w: 723, h: 1200 },
-      { src: "/celyboo/media/03.jpg", w: 723, h: 1200 },
+      { src: "/celyboo/media/01.jpg", w: 800, h: 1328 },
+      { src: "/celyboo/media/02.jpg", w: 800, h: 1328 },
+      { src: "/celyboo/media/03.jpg", w: 800, h: 1328 },
       { src: "/celyboo/media/06.jpg", w: 723, h: 1200, locked: true }
     ]
   },
@@ -91,18 +91,25 @@ var LOVIX_MODELS = [
     avatar: "/watercherrypie/media/avatar.jpg",
     card: "/watercherrypie/media/01.jpg",
     affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.204",
+    heroLoop: {
+      mp4: "/watercherrypie/media/loop.mp4",
+      webp: "/watercherrypie/media/loop.webp",
+      poster: "/watercherrypie/media/01.jpg",
+      w: 480,
+      h: 704
+    },
     slides: [
-      { src: "/watercherrypie/media/01.jpg", w: 800, h: 1200 },
-      { src: "/watercherrypie/media/02.jpg", w: 800, h: 1200 },
-      { src: "/watercherrypie/media/03.jpg", w: 800, h: 1200 },
-      { src: "/watercherrypie/media/04.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/01.jpg", w: 832, h: 1248 },
+      { src: "/watercherrypie/media/02.jpg", w: 832, h: 1248 },
+      { src: "/watercherrypie/media/03.jpg", w: 832, h: 1248 },
+      { src: "/watercherrypie/media/04.jpg", w: 832, h: 1248 },
       { src: "/watercherrypie/media/05.jpg", w: 800, h: 1200 },
       { src: "/watercherrypie/media/06.jpg", w: 800, h: 1200, locked: true }
     ],
     strip: [
-      { src: "/watercherrypie/media/01.jpg", w: 800, h: 1200 },
-      { src: "/watercherrypie/media/02.jpg", w: 800, h: 1200 },
-      { src: "/watercherrypie/media/03.jpg", w: 800, h: 1200 },
+      { src: "/watercherrypie/media/01.jpg", w: 832, h: 1248 },
+      { src: "/watercherrypie/media/02.jpg", w: 832, h: 1248 },
+      { src: "/watercherrypie/media/03.jpg", w: 832, h: 1248 },
       { src: "/watercherrypie/media/06.jpg", w: 800, h: 1200, locked: true }
     ]
   },
@@ -115,19 +122,26 @@ var LOVIX_MODELS = [
     avatar: "/nany136/media/avatar.jpg",
     card: "/nany136/media/01.jpg",
     affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.205",
+    heroLoop: {
+      mp4: "/nany136/media/loop.mp4",
+      webp: "/nany136/media/loop.webp",
+      poster: "/nany136/media/01.jpg",
+      w: 480,
+      h: 704
+    },
     slides: [
-      { src: "/nany136/media/01.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/02.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/03.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/04.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/05.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/06.jpg", w: 723, h: 1200, locked: true }
+      { src: "/nany136/media/01.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/02.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/03.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/04.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/05.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/06.jpg", w: 800, h: 1328, locked: true }
     ],
     strip: [
-      { src: "/nany136/media/01.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/02.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/03.jpg", w: 723, h: 1200 },
-      { src: "/nany136/media/06.jpg", w: 723, h: 1200, locked: true }
+      { src: "/nany136/media/01.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/02.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/03.jpg", w: 800, h: 1328 },
+      { src: "/nany136/media/06.jpg", w: 800, h: 1328, locked: true }
     ]
   },
   {
@@ -140,17 +154,17 @@ var LOVIX_MODELS = [
     card: "/hannahnodubs/media/01.jpg",
     affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.206",
     slides: [
-      { src: "/hannahnodubs/media/01.jpg", w: 723, h: 1200 },
-      { src: "/hannahnodubs/media/02.jpg", w: 723, h: 1200 },
-      { src: "/hannahnodubs/media/03.jpg", w: 723, h: 1200 },
-      { src: "/hannahnodubs/media/04.jpg", w: 723, h: 1200 },
-      { src: "/hannahnodubs/media/05.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/01.jpg", w: 800, h: 1328 },
+      { src: "/hannahnodubs/media/02.jpg", w: 800, h: 1328 },
+      { src: "/hannahnodubs/media/03.jpg", w: 800, h: 1328 },
+      { src: "/hannahnodubs/media/04.jpg", w: 800, h: 1328 },
+      { src: "/hannahnodubs/media/05.jpg", w: 800, h: 1328 },
       { src: "/hannahnodubs/media/06.jpg", w: 723, h: 1200, locked: true }
     ],
     strip: [
-      { src: "/hannahnodubs/media/01.jpg", w: 723, h: 1200 },
-      { src: "/hannahnodubs/media/02.jpg", w: 723, h: 1200 },
-      { src: "/hannahnodubs/media/03.jpg", w: 723, h: 1200 },
+      { src: "/hannahnodubs/media/01.jpg", w: 800, h: 1328 },
+      { src: "/hannahnodubs/media/02.jpg", w: 800, h: 1328 },
+      { src: "/hannahnodubs/media/03.jpg", w: 800, h: 1328 },
       { src: "/hannahnodubs/media/06.jpg", w: 723, h: 1200, locked: true }
     ]
   }
