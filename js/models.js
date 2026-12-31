@@ -167,6 +167,31 @@ var LOVIX_MODELS = [
       { src: "/hannahnodubs/media/03.jpg", w: 800, h: 1328 },
       { src: "/hannahnodubs/media/06.jpg", w: 723, h: 1200, locked: true }
     ]
+  },
+  {
+    id: "tesflawless",
+    name: "Tesflawless",
+    videos: 82,
+    photos: 51,
+    verified: true,
+    avatar: "/tesflawless/media/avatar.jpg",
+    card: "/tesflawless/media/01.jpg",
+    // TODO confirm AFNO 207
+    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.207",
+    slides: [
+      { src: "/tesflawless/media/01.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/02.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/03.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/04.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/05.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/06.jpg", w: 800, h: 1328, locked: true }
+    ],
+    strip: [
+      { src: "/tesflawless/media/01.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/02.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/03.jpg", w: 800, h: 1328 },
+      { src: "/tesflawless/media/06.jpg", w: 800, h: 1328, locked: true }
+    ]
   }
 ];
 

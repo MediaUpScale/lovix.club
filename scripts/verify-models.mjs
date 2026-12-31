@@ -11,7 +11,7 @@ const modelsCtx = vm.createContext({});
 vm.runInContext(modelsSrc, modelsCtx);
 const { LOVIX_MODELS } = modelsCtx;
 
-const NEW_IDS = ["celyboo", "watercherrypie", "nany136", "hannahnodubs"];
+const NEW_IDS = ["celyboo", "watercherrypie", "nany136", "hannahnodubs", "tesflawless"];
 const STREAMATE_AFFILIATE = {
   lada: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.201",
   moo: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.202",
@@ -19,6 +19,7 @@ const STREAMATE_AFFILIATE = {
   watercherrypie: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.204",
   nany136: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.205",
   hannahnodubs: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.206",
+  tesflawless: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.207",
 };
 const STORE = "/cursor/stores/bot/lovix-models-v2";
 const LOOP_IDS = ["celyboo", "watercherrypie", "nany136"];
