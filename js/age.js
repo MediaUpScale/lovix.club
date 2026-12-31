@@ -15,7 +15,8 @@
       lower === "/celyboo/" || lower.indexOf("/celyboo/") === 0 ||
       lower === "/watercherrypie/" || lower.indexOf("/watercherrypie/") === 0 ||
       lower === "/nany136/" || lower.indexOf("/nany136/") === 0 ||
-      lower === "/hannahnodubs/" || lower.indexOf("/hannahnodubs/") === 0;
+      lower === "/hannahnodubs/" || lower.indexOf("/hannahnodubs/") === 0 ||
+      lower === "/tesflawless/" || lower.indexOf("/tesflawless/") === 0;
     if (isProfile && target !== here) {
       location.replace(target);
       return;
