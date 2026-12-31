@@ -13,6 +13,15 @@ const { LOVIX_MODELS } = modelsCtx;
 
 const NEW_IDS = ["celyboo", "watercherrypie", "nany136", "hannahnodubs", "tesflawless"];
 const STREAMATE_AFFILIATE = {
+  lada: "https://streamate.com/landing/click/?AFNO=2-176420.201",
+  moo: "https://streamate.com/landing/click/?AFNO=2-176420.202",
+  celyboo: "https://streamate.com/landing/click/?AFNO=2-176420.203",
+  watercherrypie: "https://streamate.com/landing/click/?AFNO=2-176420.204",
+  nany136: "https://streamate.com/landing/click/?AFNO=2-176420.205",
+  hannahnodubs: "https://streamate.com/landing/click/?AFNO=2-176420.206",
+  tesflawless: "https://streamate.com/landing/click/?AFNO=2-176420.207",
+};
+const STREAMATE_AFFILIATE_SIGNUP = {
   lada: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.201",
   moo: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.202",
   celyboo: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.203",
@@ -50,6 +59,11 @@ for (const [id, affiliateUrl] of Object.entries(STREAMATE_AFFILIATE)) {
   const model = LOVIX_MODELS.find((m) => m.id === id);
   assert.ok(model, `model ${id} in models.js`);
   assert.equal(model.affiliate, affiliateUrl, `affiliate ${id}`);
+  assert.equal(
+    model.affiliateSignup,
+    STREAMATE_AFFILIATE_SIGNUP[id],
+    `affiliateSignup ${id}`
+  );
 }
 
 for (const id of NEW_IDS) {

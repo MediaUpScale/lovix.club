@@ -1,6 +1,7 @@
 /* Add a creator here, then copy lada/index.html to /{id}/index.html
    and set LOVIX_PAGE to that id. Photos live in /{id}/media/.
-   The first slide is the one that opens the page and the offer. */
+   The first slide is the one that opens the page and the offer.
+   affiliateSignup is the backup signup URL for when pay-per-signup is approved. */
 var LOVIX_MODELS = [
   {
     id: "lada",
@@ -10,7 +11,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/lada/media/avatar.jpg",
     card: "/lada/media/01.jpg",
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.201",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.201",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.201",
     slides: [
       { src: "/lada/media/04.jpg", w: 583, h: 789 },
       { src: "/lada/media/02.jpg", w: 582, h: 792 },
@@ -35,7 +37,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/moo/media/avatar.jpg",
     card: "/moo/media/01.jpg",
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.202",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.202",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.202",
     slides: [
       { src: "/moo/media/01.jpg", w: 527, h: 851 },
       { src: "/moo/media/02.jpg", w: 766, h: 865 },
@@ -59,7 +62,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/celyboo/media/avatar.jpg",
     card: "/celyboo/media/01.jpg",
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.203",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.203",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.203",
     heroLoop: {
       mp4: "/celyboo/media/loop.mp4",
       webp: "/celyboo/media/loop.webp",
@@ -90,7 +94,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/watercherrypie/media/avatar.jpg",
     card: "/watercherrypie/media/01.jpg",
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.204",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.204",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.204",
     heroLoop: {
       mp4: "/watercherrypie/media/loop.mp4",
       webp: "/watercherrypie/media/loop.webp",
@@ -121,7 +126,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/nany136/media/avatar.jpg",
     card: "/nany136/media/01.jpg",
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.205",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.205",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.205",
     heroLoop: {
       mp4: "/nany136/media/loop.mp4",
       webp: "/nany136/media/loop.webp",
@@ -152,7 +158,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/hannahnodubs/media/avatar.jpg",
     card: "/hannahnodubs/media/01.jpg",
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.206",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.206",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.206",
     slides: [
       { src: "/hannahnodubs/media/01.jpg", w: 800, h: 1328 },
       { src: "/hannahnodubs/media/02.jpg", w: 800, h: 1328 },
@@ -176,8 +183,8 @@ var LOVIX_MODELS = [
     verified: true,
     avatar: "/tesflawless/media/avatar.jpg",
     card: "/tesflawless/media/01.jpg",
-    // TODO confirm AFNO 207
-    affiliate: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.207",
+    affiliate: "https://streamate.com/landing/click/?AFNO=2-176420.207",
+    affiliateSignup: "https://streamate.com/landing/click/signup/register/?AFNO=2-176420.207",
     slides: [
       { src: "/tesflawless/media/01.jpg", w: 800, h: 1328 },
       { src: "/tesflawless/media/02.jpg", w: 800, h: 1328 },
